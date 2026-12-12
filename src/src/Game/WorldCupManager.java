@@ -13,7 +13,7 @@ public class WorldCupManager {
     private LunchMenu winner;
 
     public WorldCupManager(List<LunchMenu>menus){
-        if(menus == null || menus.size() != 32){
+        if(menus == null || menus.size() != 64){
             throw new IllegalArgumentException("급식 메뉴는 64개 입니다.");
         }
         this.originalMenus = new ArrayList<>(menus);
@@ -22,13 +22,13 @@ public class WorldCupManager {
         start();
     }
 
-    public void start(){
+    public void start() {
         menus = new ArrayList<>(originalMenus);
         Collections.shuffle(menus);
 
         winners.clear();
         matchIndex = 0;
-        finished =false;
+        finished = false;
         winner = null;
     }
 
