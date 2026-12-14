@@ -70,7 +70,7 @@ public class CafeteriaWorldCupGUI extends JFrame {
         };
 
         for (int i = 0; i < sampleNames.length; i++) {
-            String path = "images/menu_" + (i + 1) + ".jpg";
+            String path = "src/src/images/" + (i + 1) + ".jpg";
             MenuItem item = new MenuItem(sampleNames[i], path);
             item.setIcon(loadResizedIcon(path, sampleNames[i]));
             allMenus.add(item);
